@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <!-- add meta tags for SEO (author, description) -->
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Tic-Tac-Toe</title>
+</head>
+
+<body>
+    <header aria-label="Score Board" class="score-board">
+        <div class="player-1-block">
+            <h2>Player 1</h2>
+            <p>Score: <span id="player-1-score"></span></p>
+        </div>
+        <div class="player-2-block">
+            <h2>Player 2</h2>
+            <p>Score: <span id="player-2-score"></span></p>
+        </div>
+    </header>
+    <main class="main-layout">
+        <div aria-label="Game Board" id="game-board" class="game-board">
+        </div>
+
+        <div class="toast" id="toast" role="alert" aria-atomic="true" aria-live="polite">
+            <div class="toast-actions">
+                <button id="new-round-btn" aria-label="Start a new round">New Round</button>
+                <button id="reset-game-btn" aria-label="Reset the entire game">Reset Game</button>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

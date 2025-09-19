@@ -1,0 +1,11 @@
+#1 Create the board
+
+#2 Highlight current player to perform turn
+
+#add howler js for sound effects
+
+Highlight the winning block
+
+// drop down for new game or new round
+
+#vibe code this shit
